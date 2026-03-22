@@ -4,7 +4,7 @@
 
 ---
 
-## English {#english}
+<h2 id="english">English</h2>
 
 A SuttaCentral-aligned Reader
 
@@ -18,7 +18,7 @@ Search, read, and hear SuttaCentral-aligned Early Buddhist Text (EBT) scriptures
 
 ---
 
-## Deutsch {#deutsch}
+<h2 id="deutsch">Deutsch</h2>
 
 Ein Leseprogramm begleitend zu SuttaCentral
 
@@ -32,7 +32,7 @@ Durchsuche, lies und höre ausgerichtete frühe buddhistische Texte (Suttas) von
 
 ---
 
-## Español {#español}
+<h2 id="español">Español</h2>
 
 Un lector alineado con SuttaCentral
 
@@ -46,7 +46,7 @@ Busca, lee y escucha textos budistas antiguos (suttas) alineados con SuttaCentra
 
 ---
 
-## Français {#français}
+<h2 id="français">Français</h2>
 
 Un lecteur aligné avec SuttaCentral
 
@@ -60,7 +60,7 @@ Recherchez, lisez et écoutez les textes bouddhistes anciens (suttas) alignés a
 
 ---
 
-## Lietuvių {#lietuvių}
+<h2 id="lietuvių">Lietuvių</h2>
 
 Skaitytuvas, suderintas su SuttaCentral
 
@@ -74,7 +74,7 @@ Ieškokite, skaitykite ir klausykitės su SuttaCentral suderintų ankstyvųjų b
 
 ---
 
-## Português {#português}
+<h2 id="português">Português</h2>
 
 Um leitor alinhado com SuttaCentral
 
@@ -88,7 +88,7 @@ Pesquise, leia e ouça textos budistas antigos (suttas) alinhados com o SuttaCen
 
 ---
 
-## Русский {#русский}
+<h2 id="русский">Русский</h2>
 
 Средство чтения, согласованное с SuttaCentral
 
