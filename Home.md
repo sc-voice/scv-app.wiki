@@ -20,6 +20,8 @@ Search, read, and hear SuttaCentral-aligned Early Buddhist Text (EBT) scriptures
 
 ## Deutsch {#deutsch}
 
+Ein Leseprogramm begleitend zu SuttaCentral
+
 ### Übersicht
 
 Durchsuche, lies und höre ausgerichtete frühe buddhistische Texte (Suttas) von SuttaCentral von ausgewählten Autoren in mehreren Sprachen offline.
