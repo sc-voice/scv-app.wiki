@@ -1,6 +1,7 @@
-![scVoice App Icon](images/app-icon.png)
-
-# scVoice
+<div style="display: flex; align-items: center; gap: 10px;">
+  <img src="images/app-icon.png" alt="scVoice App Icon" width="64" height="64">
+  <h1>scVoice</h1>
+</div>
 
 **Languages:** [English](#english) | [Deutsch](#deutsch) | [Español](#español) | [Français](#français) | [Lietuvių](#lietuvių) | [Português](#português) | [Русский](#русский)
 
