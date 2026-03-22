@@ -1,6 +1,4 @@
-# Welcome to scVoice
-
-A SuttaCentral-aligned Reader
+# scVoice
 
 **Languages:** [English](#english) | [Deutsch](#deutsch) | [Español](#español) | [Français](#français) | [Lietuvių](#lietuvių) | [Português](#português) | [Русский](#русский)
 
