@@ -1,5 +1,7 @@
 # scVoice
 
+![scVoice App Icon](images/app-icon.png)
+
 **Languages:** [English](#english) | [Deutsch](#deutsch) | [Español](#español) | [Français](#français) | [Lietuvių](#lietuvių) | [Português](#português) | [Русский](#русский)
 
 ---
