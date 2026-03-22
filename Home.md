@@ -8,6 +8,8 @@ A SuttaCentral-aligned Reader
 
 ## English {#english}
 
+A SuttaCentral-aligned Reader
+
 ### Overview
 
 Search, read, and hear SuttaCentral-aligned Early Buddhist Text (EBT) scriptures (suttas) offline for selected authors in multiple languages.
@@ -34,6 +36,8 @@ Durchsuche, lies und höre ausgerichtete frühe buddhistische Texte (Suttas) von
 
 ## Español {#español}
 
+Un lector alineado con SuttaCentral
+
 ### Descripción General
 
 Busca, lee y escucha textos budistas antiguos (suttas) alineados con SuttaCentral sin conexión para autores seleccionados en varios idiomas.
@@ -45,6 +49,8 @@ Busca, lee y escucha textos budistas antiguos (suttas) alineados con SuttaCentra
 ---
 
 ## Français {#français}
+
+Un lecteur aligné avec SuttaCentral
 
 ### Aperçu
 
@@ -58,6 +64,8 @@ Recherchez, lisez et écoutez les textes bouddhistes anciens (suttas) alignés a
 
 ## Lietuvių {#lietuvių}
 
+Skaitytuvas, suderintas su SuttaCentral
+
 ### Apžvalga
 
 Ieškokite, skaitykite ir klausykitės su SuttaCentral suderintų ankstyvųjų budistų tekstų (sutų) neprisijungus, pasirinktų autorių keliomis kalbomis.
@@ -70,6 +78,8 @@ Ieškokite, skaitykite ir klausykitės su SuttaCentral suderintų ankstyvųjų b
 
 ## Português {#português}
 
+Um leitor alinhado com SuttaCentral
+
 ### Visão geral
 
 Pesquise, leia e ouça textos budistas antigos (suttas) alinhados com o SuttaCentral offline para autores selecionados em vários idiomas.
@@ -81,6 +91,8 @@ Pesquise, leia e ouça textos budistas antigos (suttas) alinhados com o SuttaCen
 ---
 
 ## Русский {#русский}
+
+Средство чтения, согласованное с SuttaCentral
 
 ### Обзор
 
