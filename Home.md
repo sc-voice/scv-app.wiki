@@ -23,7 +23,7 @@ Search, read, and hear SuttaCentral-aligned Early Buddhist Text (EBT) scriptures
 
 <h2 id="deutsch">Deutsch</h2>
 
-Ein Leseprogramm begleitend zu SuttaCentral
+Ein SuttaCentral-Leseprogramm
 
 ### Übersicht
 
@@ -31,7 +31,7 @@ Durchsuche, lies und höre ausgerichtete frühe buddhistische Texte (Suttas) von
 
 ### Herunterladen
 
-[scVoice im App Store herunterladen](https://apps.apple.com/us/app/scvoice/id6757818592)
+[scVoice im App-Store herunterladen](https://apps.apple.com/us/app/scvoice/id6757818592)
 
 ---
 
