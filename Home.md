@@ -23,7 +23,7 @@ Search, read, and hear SuttaCentral-aligned Early Buddhist Text (EBT) scriptures
 
 <h2 id="deutsch">Deutsch</h2>
 
-Hören von SuttaCentral-Texten
+SuttaCentral-Texte hören
 
 ### Übersicht
 
