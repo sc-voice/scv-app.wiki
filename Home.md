@@ -51,7 +51,7 @@ Busca, lee y escucha textos budistas antiguos (suttas) alineados con SuttaCentra
 
 <h2 id="français">Français</h2>
 
-Un lecteur aligné avec SuttaCentral
+Un lecteur pour SuttaCentral
 
 ### Aperçu
 
