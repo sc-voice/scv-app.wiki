@@ -5,27 +5,27 @@
 * Access Settings while viewing a document
 * Content updated May 2026
 
-## Portuguese
+## Português
 * Pesquisa lematizada para texto dentro de um documento
 * Acessar Configurações enquanto visualiza um documento
 * Conteúdo atualizado em maio de 2026
 
-## German
+## Deutsch
 * Lematisierte Suche nach Text innerhalb eines Dokuments
 * Einstellungen beim Anzeigen eines Dokuments aufrufen
 * Inhalt aktualisiert Mai 2026
 
-## French
+## Français
 * Recherche lemmatisée de texte dans un document
 * Accéder aux Paramètres lors de la consultation d'un document
 * Contenu mis à jour en mai 2026
 
-## Russian
+## Pусский
 * Лемматизированный поиск текста в документе
 * Доступ к Параметрам при просмотре документа
 * Содержание обновлено май 2026
 
-## Spanish
+## Español
 * Búsqueda lematizada de texto dentro de un documento
 * Acceder a Configuración mientras se visualiza un documento
 * Contenido actualizado mayo de 2026
