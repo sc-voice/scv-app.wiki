@@ -11,9 +11,9 @@
 * Conteúdo atualizado em maio de 2026
 
 ## Deutsch
-* Lematisierte Suche nach Text innerhalb eines Dokuments
-* Einstellungen beim Anzeigen eines Dokuments aufrufen
-* Inhalt aktualisiert Mai 2026
+* Suche innerhalb eines Dokuments mit Anzeige der Wortgrundform
+* Beim Anzeigen eines Dokuments Einstellungen aufrufen
+* Inhalt aktualisiert Mai 2026, enthält jetzt den vollständigen Umfang von Silashin Sabbamittas deutschem Übersetzungsprojekt
 
 ## Français
 * Recherche lemmatisée de texte dans un document
