@@ -12,7 +12,7 @@
 
 ## Deutsch
 * Suche innerhalb eines Dokuments mit Anzeige der Wortgrundform
-* Beim Anzeigen eines Dokuments Einstellungen aufrufen
+* Auf die Einstellungen zugreifen, während ein Dokument angezeigt wird
 * Inhalt aktualisiert Mai 2026, enthält jetzt den vollständigen Umfang von Silashin Sabbamittas deutschem Übersetzungsprojekt
 
 ## Français
